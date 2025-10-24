@@ -1,5 +1,34 @@
-<!-- index.html -->
-<html>
-  <head><title>n8npage</title></head>
-  <body><h1>Hola mundo desde GitHub Pages 🚀</h1></body>
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>n8npage</title>
+
+    <!-- Estilos del chat de n8n -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/@n8n/chat/dist/style.css"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <h1>Hola mundo desde GitHub Pages 🚀</h1>
+
+    <!-- Contenedor del chat (opcional) -->
+    <div id="n8n-chat"></div>
+
+    <!-- Script del chat de n8n -->
+    <script type="module">
+      import { createChat } from "https://cdn.jsdelivr.net/npm/@n8n/chat/dist/chat.bundle.es.js";
+
+      createChat({
+        webhookUrl: "https://mikeld.app.n8n.cloud/webhook/de6a192f-3c0b-4e9d-8b08-c768c960b6d1/chat", 
+        // opciones extra opcionales:
+        // title: "Asistente n8n",
+        // theme: "light", // o "dark"
+        // defaultOpen: true,
+      });
+    </script>
+  </body>
 </html>
